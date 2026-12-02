@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Esconde os <br> do HTML para não ocuparem espaço vertical */
+br {
+    display: none;
+}
+
+body {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh; /* Trava a altura exata da tela */
+    padding: 10px;
+    overflow: hidden; /* Impede a barra de rolagem */
+}
+
+h1 {
+    color: #000000ec;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+    text-align: center;
+   font-family: Courier New, monospace
+}
+
+form {
+    background: #eeeeee;
+    padding: 16px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 380px;
+    border: 1px solid #000000;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    color: #4a5568;
+    margin-top: 6px;
+    margin-bottom: 2px;
+    font-size: 0.8rem;
+}
+
+input {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+    border-color: #5b5563;
+    box-shadow: 0 0 0 2px rgba(76, 82, 91, 0.507);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 12px;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #ababab;
+}
+
+.imagem {
+    max-width: 250px; /* Reduzido para caber junto na tela */
+    height: auto;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
